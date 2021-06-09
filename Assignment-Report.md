@@ -37,7 +37,6 @@ Byte B: 0x92 = 146
 
 (256 * 9 + 146) / 4 = 612.5
 
-
 My proposed system is a Car Tracking Device, that can track vehicle data, through the
 OBD port via a connected OBD reader. The reader will gather information such as
 Speed and RPM.
@@ -77,49 +76,50 @@ This connects to the car’s OBD II port, and sends and received serial messages
 My selected OBD interface device was a bluetooth device, which utilises a bluetooth
 serial port for communication. The Raspberry PI binds the MAC address of the adapter
 to /dev/rfcomm0, to interface with the device
-## Software Diagram:
 
-MariaDB:
+## Software Diagram:
+![Software Diagram](https://i.imgur.com/Gh8PdQ8.png)
+
+### MariaDB:
 Stores and return system data to Python and PHP code running on the web server
-Python:
+
+### Python:
 Runs script that records, processes and saves connected sensor’s data
-Apache:
+
+### Apache:
 Runs a PHP Web App, that users access to view system data
 PHP connects to Maria DB database
 
 # Implementation:
 Vehicle when connected to Car:
-● USB C Cable provides Raspberry PI
-device with Power
-● 3.5mm audio jack connects to Car’s
-Audio System, allowing Text to Voice
-messages to be heard“Idle” state LED turned on, whilst
-system is in action
-This occurs when the recorded
-average engine RPM for the last 30
-seconds is less than 1000 RPM
-“Economical” state LED turned on,
-whilst system is in action
-This occurs when the average
-recorded engine RPM for the last 30
-seconds is less than or equal to 2200
-RPM.
-“Aggressive” state LED turned on,
-whilst system is in action
-This occurs when the average
-recorded engine RPM for the last 30
-seconds is greater than 2200 RPM.Web App
-Home Page:
-Shows the last known position of the vehicle and the start position associated with this
-journey.
-Previous Journeys:
-Shows information for all journeys recorded in the system, including links to view
-speeding incidents (when relevant) and more detailed journey information
-Speeding Incidents:
+● USB C Cable provides Raspberry PI device with Power
+● 3.5mm audio jack connects to Car’s Audio System, allowing Text to Voice messages to be heard
+
+![Hardware Img 1](https://i.imgur.com/8beJ6d2.png)
+
+| Description | Picture | 
+| --------------- | --------------- | 
+| “Idle” state LED turned on, whilst system is in action. This occurs when the recorded average engine RPM for the last 30 seconds is less than 1000 RPM | ![](https://i.imgur.com/7WsCrLp.png) | 
+| “Economical” state LED turned on, whilst system is in action. This occurs when the average recorded engine RPM for the last 30 seconds is less than or equal to 2200 RPM. | ![](https://i.imgur.com/GRWCkkU.png) | 
+| “Aggressive” state LED turned on, whilst system is in action. This occurs when the average recorded engine RPM for the last 30 seconds is greater than 2200 RPM. | ![](https://i.imgur.com/4ZiwEBf.png) | 
+
+# Web App
+## Home Page:
+Shows the last known position of the vehicle and the start position associated with this journey.
+![](https://i.imgur.com/O4uhb25.png)
+
+## Previous Journeys:
+Shows information for all journeys recorded in the system, including links to view speeding incidents (when relevant) and more detailed journey information
+![](https://i.imgur.com/UFpz5Tr.png)
+
+## Speeding Incidents:
 Shows all of the speeding incidents that occur for a given journey
-Provides information such as Speed Limit for the location and the vehicle’s speedDetailed Journey View:
-Shows all of the recorded locations for the journey, a speed vs time graph and a RPM
-vs time graph
+This page provides information such as Speed Limit for the location and the vehicle’s speed
+![](https://i.imgur.com/hfJIfGy.png)
+
+## Detailed Journey View:
+Shows all of the recorded locations for the journey, a speed vs time graph and a RPM vs time graph
+![](https://i.imgur.com/gYSFTLU.png)
 
 # Resources
 
