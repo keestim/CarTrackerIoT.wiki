@@ -27,21 +27,31 @@ The output from these PIDs isn’t always the desired value.
 When a PID is requested, multiple bytes of data may be sent. For RPM, 2 bytes of data
 are sent, and the following formula is used to calculate the RPM:
 
-RPM = (256 * A + B)/100
-(OBD-II PIDs - Wikipedia, 2021)
+RPM = (256 * A + B)/100 (OBD-II PIDs - Wikipedia, 2021)
+
 Example:
+
 Byte A: 0x09 = 9
+
 Byte B: 0x92 = 146
-(256 * 9 + 146) / 4 = 612.5My proposed system is a Car Tracking Device, that can track vehicle data, through the
+
+(256 * 9 + 146) / 4 = 612.5
+
+
+My proposed system is a Car Tracking Device, that can track vehicle data, through the
 OBD port via a connected OBD reader. The reader will gather information such as
 Speed and RPM.
+
 The system will also track the location of the vehicle, via a GPS module.
+
 The system will inform the owner of the vehicle to see where the car has been and
 evaluate how the car has been driven, by reviewing the data through the web app. This
 is a helpful feature in case the vehicle’s owner lent the car to someone else.
+
 The system has access to an external API, which will return the speed limit of the
 current location, which is provided by the GPS. This allows the system to keep track of if
 the vehicle’s speed exceeds the speed limit, recording this information.
+
 Lastly, the proposed system will have a set of 3 LEDs that will provide visual feedback
 to the driver, regarding how “aggressive” their driving is, which is measured by the
 average RPM of the car for the journey. A high average RPM correlates to “aggressive”
