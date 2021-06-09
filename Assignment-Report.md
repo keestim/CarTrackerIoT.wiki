@@ -117,54 +117,40 @@ vs time graph
 # Resources
 
 Information regarding reading from Raspberry Pi serial port:
-* https://raspberrypi.stackexchange.com/questions/15600/reading-from-serial-port-
-loop
+* https://raspberrypi.stackexchange.com/questions/15600/reading-from-serial-port-loop
 * https://gist.github.com/dpslwk/51080db152042dcbfee6
 * https://stackoverflow.com/questions/17553543/pyserial-non-blocking-read-loop
 Reading Bytes:
-* https://stackoverflow.com/questions/31529421/weird-output-value-bvalue-r-n-pyt
-hon-serial-readConnecting to bluetooth OBD Adapter and Commands:
+* https://stackoverflow.com/questions/31529421/weird-output-value-bvalue-r-n-python-serial-readConnecting to bluetooth OBD Adapter and Commands:
 * https://github.com/huirad/rpi_obd2
 OBD PIDs and Formulas:
 * https://www.tutorialspoint.com/python/python_multithreading.htm
 Reading Serial GPS:
-* https://www.engineersgarage.com/microcontroller-projects/articles-raspberry-pi-n
-eo-6m-gps-module-interfacing/
+* https://www.engineersgarage.com/microcontroller-projects/articles-raspberry-pi-neo-6m-gps-module-interfacing/
 
 Python Threads:
 * https://www.tutorialspoint.com/python/python_multithreading.htm
 
 Python Locks:
-* https://www.bogotobogo.com/python/Multithread/python_multithreading_Synchro
-nization_Lock_Objects_Acquire_Release.php
+* https://www.bogotobogo.com/python/Multithread/python_multithreading_Synchronization_Lock_Objects_Acquire_Release.php
 Using Pins for input and output on Raspberry PI:
-* https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-w
-ith-the-raspberry-pi/experiment-1-digital-input-and-output
+* https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/experiment-1-digital-input-and-output
 
 Speed Limit:
-* https://stackoverflow.com/questions/59185937/azure-maps-can-i-get-the-speed-li
-mit-of-the-roads
-* https://docs.microsoft.com/en-us/rest/api/maps/search/getsearchaddressreversePHP SQL:
+* https://stackoverflow.com/questions/59185937/azure-maps-can-i-get-the-speed-limit-of-the-roads
+* https://docs.microsoft.com/en-us/rest/api/maps/search/getsearchaddressreverse
+
+PHP SQL:
 * https://www.w3schools.com/php/php_mysql_connect.asp
 * https://www.w3schools.com/php/php_mysql_insert.asp
 
 Google Maps API:
-* https://stackoverflow.com/questions/59338101/using-react-state-how-can-i-remov
-e-markers-from-a-google-map-before-adding-new
-* https://stackoverflow.com/questions/55351697/how-to-remove-old-map-markers-
-and-update-new-in-google-maps
+* https://stackoverflow.com/questions/59338101/using-react-state-how-can-i-remove-markers-from-a-google-map-before-adding-new
+* https://stackoverflow.com/questions/55351697/how-to-remove-old-map-markers-and-update-new-in-google-maps
 * https://developers.google.com/maps/documentation/javascript/overview
 
 Report References:
-Obdii.com. 2011. OBDII - On-Board Diagnostic's System - Does My Car Have OBD-II?
-The Connector andCommunications.. [online] Available at:
-<http://www.obdii.com/connector.html> [Accessed 23 April 2021].
-Plxdevices.com. 2015. OBDII Compatibility. [online] Available at:
-<https://www.plxdevices.com/obdii-compliant-vehicles-s/153.htm> [Accessed 23 April
-2021].
-Electronics, C., n.d. OBD2 Explained - A Simple Intro (2021). [online] CSS Electronics.
-Available at:
-<https://www.csselectronics.com/screen/page/simple-intro-obd2-explained/language/en
-> [Accessed 23 April 2021].
-En.wikipedia.org. 2021. OBD-II PIDs - Wikipedia. [online] Available at:
-<https://en.wikipedia.org/wiki/OBD-II_PIDs> [Accessed 23 April 2021].
+* Obdii.com. 2011. OBDII - On-Board Diagnostic's System - Does My Car Have OBD-II? The Connector andCommunications.. [online] Available at: <http://www.obdii.com/connector.html> [Accessed 23 April 2021].
+* Plxdevices.com. 2015. OBDII Compatibility. [online] Available at: <https://www.plxdevices.com/obdii-compliant-vehicles-s/153.htm> [Accessed 23 April 2021].
+* Electronics, C., n.d. OBD2 Explained - A Simple Intro (2021). [online] CSS Electronics. Available at: <https://www.csselectronics.com/screen/page/simple-intro-obd2-explained/language/en> [Accessed 23 April 2021].
+* En.wikipedia.org. 2021. OBD-II PIDs - Wikipedia. [online] Available at: <https://en.wikipedia.org/wiki/OBD-II_PIDs> [Accessed 23 April 2021].
