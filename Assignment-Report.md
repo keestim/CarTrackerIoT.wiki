@@ -9,7 +9,7 @@ all vehicles manufactured in Australia and New Zealand after the 1st of January 
 (OBDII Compatibility, 2015), and significantly earlier in other regions such as in the US,
 which required OBD ports to be present on vehicles manufactured since the 1st of
 January 1996. (OBDII - On-Board Diagnostic's System - Does My Car Have OBD-II?
-The Connector andCommunications., 2011)
+The Connector and Communications., 2011)
 
 Using a universal port for my system, it can work on a multitude of cars, from a
 multitude of manufacturers, without needing any modifications.
@@ -115,40 +115,46 @@ Shows all of the recorded locations for the journey, a speed vs time graph and a
 vs time graph
 
 # Resources
+
 Information regarding reading from Raspberry Pi serial port:
-● https://raspberrypi.stackexchange.com/questions/15600/reading-from-serial-port-
+* https://raspberrypi.stackexchange.com/questions/15600/reading-from-serial-port-
 loop
-● https://gist.github.com/dpslwk/51080db152042dcbfee6
-● https://stackoverflow.com/questions/17553543/pyserial-non-blocking-read-loop
+* https://gist.github.com/dpslwk/51080db152042dcbfee6
+* https://stackoverflow.com/questions/17553543/pyserial-non-blocking-read-loop
 Reading Bytes:
-● https://stackoverflow.com/questions/31529421/weird-output-value-bvalue-r-n-pyt
+* https://stackoverflow.com/questions/31529421/weird-output-value-bvalue-r-n-pyt
 hon-serial-readConnecting to bluetooth OBD Adapter and Commands:
-● https://github.com/huirad/rpi_obd2
+* https://github.com/huirad/rpi_obd2
 OBD PIDs and Formulas:
-● https://www.tutorialspoint.com/python/python_multithreading.htm
+* https://www.tutorialspoint.com/python/python_multithreading.htm
 Reading Serial GPS:
-● https://www.engineersgarage.com/microcontroller-projects/articles-raspberry-pi-n
+* https://www.engineersgarage.com/microcontroller-projects/articles-raspberry-pi-n
 eo-6m-gps-module-interfacing/
+
 Python Threads:
-● https://www.tutorialspoint.com/python/python_multithreading.htm
+* https://www.tutorialspoint.com/python/python_multithreading.htm
+
 Python Locks:
-● https://www.bogotobogo.com/python/Multithread/python_multithreading_Synchro
+* https://www.bogotobogo.com/python/Multithread/python_multithreading_Synchro
 nization_Lock_Objects_Acquire_Release.php
 Using Pins for input and output on Raspberry PI:
-● https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-w
+* https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-w
 ith-the-raspberry-pi/experiment-1-digital-input-and-output
+
 Speed Limit:
-● https://stackoverflow.com/questions/59185937/azure-maps-can-i-get-the-speed-li
+* https://stackoverflow.com/questions/59185937/azure-maps-can-i-get-the-speed-li
 mit-of-the-roads
-● https://docs.microsoft.com/en-us/rest/api/maps/search/getsearchaddressreversePHP SQL:
-● https://www.w3schools.com/php/php_mysql_connect.asp
-● https://www.w3schools.com/php/php_mysql_insert.asp
+* https://docs.microsoft.com/en-us/rest/api/maps/search/getsearchaddressreversePHP SQL:
+* https://www.w3schools.com/php/php_mysql_connect.asp
+* https://www.w3schools.com/php/php_mysql_insert.asp
+
 Google Maps API:
-● https://stackoverflow.com/questions/59338101/using-react-state-how-can-i-remov
+* https://stackoverflow.com/questions/59338101/using-react-state-how-can-i-remov
 e-markers-from-a-google-map-before-adding-new
-● https://stackoverflow.com/questions/55351697/how-to-remove-old-map-markers-
+* https://stackoverflow.com/questions/55351697/how-to-remove-old-map-markers-
 and-update-new-in-google-maps
-● https://developers.google.com/maps/documentation/javascript/overview
+* https://developers.google.com/maps/documentation/javascript/overview
+
 Report References:
 Obdii.com. 2011. OBDII - On-Board Diagnostic's System - Does My Car Have OBD-II?
 The Connector andCommunications.. [online] Available at:
