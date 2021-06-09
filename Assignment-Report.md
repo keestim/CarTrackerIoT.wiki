@@ -58,15 +58,21 @@ average RPM of the car for the journey. A high average RPM correlates to “aggr
 driving.
 
 # Conceptual design
-## Hardware Diagram:The project consists of 4 main components, these being:
-Raspberry Pi 4:
+## Hardware Diagram:
+![Hardware Diagram](https://i.imgur.com/zGa8ehh.png)
+
+The project consists of 4 main components, these being:
+### Raspberry Pi 4:
 The microcomputer that runs the web server, database and python script
-GPS Module:
+
+### GPS Module:
 This gathers the longitude and latitude from GPS satellites
-LEDs:
+
+### LEDs:
 LEDs are used to display what the current driving style is
 Red = Aggressive, Yellow = Economical, Blue = Idle
-OBD Adapter:
+
+### OBD Adapter:
 This connects to the car’s OBD II port, and sends and received serial messages
 My selected OBD interface device was a bluetooth device, which utilises a bluetooth
 serial port for communication. The Raspberry PI binds the MAC address of the adapter
@@ -108,7 +114,8 @@ Shows the last known position of the vehicle and the start position associated w
 journey.
 Previous Journeys:
 Shows information for all journeys recorded in the system, including links to view
-speeding incidents (when relevant) and more detailed journey informationSpeeding Incidents:
+speeding incidents (when relevant) and more detailed journey information
+Speeding Incidents:
 Shows all of the speeding incidents that occur for a given journey
 Provides information such as Speed Limit for the location and the vehicle’s speedDetailed Journey View:
 Shows all of the recorded locations for the journey, a speed vs time graph and a RPM
