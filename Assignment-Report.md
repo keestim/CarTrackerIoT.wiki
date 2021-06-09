@@ -2,6 +2,7 @@
 The IoT System that I developed is a Car Tracking System, which records geographical
 journey data and information from the car itself. The system’s processed data can be
 reviewed from a web app.
+
 The system centers around the use of a Vehicle’s Onboard Vehicle Diagnostics (OBD)
 port, specifically OBD II. This is a standardized connection, which has been required on
 all vehicles manufactured in Australia and New Zealand after the 1st of January 2006
@@ -9,17 +10,23 @@ all vehicles manufactured in Australia and New Zealand after the 1st of January 
 which required OBD ports to be present on vehicles manufactured since the 1st of
 January 1996. (OBDII - On-Board Diagnostic's System - Does My Car Have OBD-II?
 The Connector andCommunications., 2011)
+
 Using a universal port for my system, it can work on a multitude of cars, from a
 multitude of manufacturers, without needing any modifications.
+
 The OBD port provides a wealth of information about a vehicle, from it’s ECU (engine
 control unit). The ECU manages the engine, and reads all of a vehicle's sensors, which
 are the source of this data.
+
 To distinguish between and request various data from the ECU, unique PIDs are used,
 with each correlating to a specific piece of data. (Electronics, n.d.)
+
 For example engine RPM/speed has a PID of 0C and Vehicle Speed has a PID of 0D.
 The output from these PIDs isn’t always the desired value.
+
 When a PID is requested, multiple bytes of data may be sent. For RPM, 2 bytes of data
 are sent, and the following formula is used to calculate the RPM:
+
 RPM = (256 * A + B)/100
 (OBD-II PIDs - Wikipedia, 2021)
 Example:
